@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Upload Project - SPSP</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- Navigation Bar -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            SPSP
+        </div>
+
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="projects.html">Projects</a>
+            </li>
+
+            <li>
+                <a href="upload-project.html">
+                    Upload Project
+                </a>
+            </li>
+
+            <li>
+                <a href="login.html">Login</a>
+            </li>
+
+            <li>
+                <a href="register.html">Register</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+
+    <!-- Upload Project Section -->
+
+    <section class="form-section">
+
+        <div class="form-container upload-container">
+
+            <h2>Upload Project</h2>
+
+            <p class="form-description">
+                Enter your project details below.
+            </p>
+
+
+            <form id="uploadForm">
+
+
+                <!-- Project Title -->
+
+                <label for="projectTitle">
+                    Project Title
+                </label>
+
+                <input
+                    type="text"
+                    id="projectTitle"
+                    placeholder="Enter project title"
+                >
+
+
+                <!-- Category -->
+
+                <label for="projectCategory">
+                    Category
+                </label>
+
+                <select id="projectCategory">
+
+                    <option value="">
+                        Select Category
+                    </option>
+
+                    <option value="Web Development">
+                        Web Development
+                    </option>
+
+                    <option value="Java">
+                        Java
+                    </option>
+
+                    <option value="Python">
+                        Python
+                    </option>
+
+                    <option value="Android">
+                        Android
+                    </option>
+
+                    <option value="Management System">
+                        Management System
+                    </option>
+
+                    <option value="Other">
+                        Other
+                    </option>
+
+                </select>
+
+
+                <!-- Technology -->
+
+                <label for="projectTechnology">
+                    Technology
+                </label>
+
+                <input
+                    type="text"
+                    id="projectTechnology"
+                    placeholder="Example: HTML, CSS, JavaScript"
+                >
+
+
+                <!-- Description -->
+
+                <label for="projectDescription">
+                    Description
+                </label>
+
+                <textarea
+                    id="projectDescription"
+                    rows="5"
+                    placeholder="Enter project description"
+                ></textarea>
+
+
+                <!-- GitHub Link -->
+
+                <label for="githubLink">
+                    GitHub Link
+                </label>
+
+                <input
+                    type="url"
+                    id="githubLink"
+                    placeholder="https://github.com/"
+                >
+
+
+                <!-- Submit -->
+
+                <button
+                    type="submit"
+                    class="btn form-btn"
+                >
+                    Submit Project
+                </button>
+
+
+            </form>
+
+
+            <p class="form-bottom">
+
+                <a href="projects.html">
+                    View Existing Projects
+                </a>
+
+            </p>
+
+
+        </div>
+
+    </section>
+
+
+
+    <footer>
+
+        <p>
+            © 2026 Student Project Showcase Portal
+        </p>
+
+    </footer>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

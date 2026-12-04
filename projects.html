@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Projects - SPSP</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- Navigation Bar -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            SPSP
+        </div>
+
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="projects.html">Projects</a>
+            </li>
+
+            <li>
+                <a href="upload-project.html">
+                    Upload Project
+                </a>
+            </li>
+
+            <li>
+                <a href="login.html">Login</a>
+            </li>
+
+            <li>
+                <a href="register.html">Register</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+
+    <!-- Projects Section -->
+
+    <section class="projects-section">
+
+        <h1>Explore Student Projects</h1>
+
+        <p class="section-description">
+            Explore academic projects created by students.
+        </p>
+
+
+        <!-- Search Box -->
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search projects..."
+            >
+
+            <button
+                onclick="searchProjects()"
+                class="btn"
+            >
+                Search
+            </button>
+
+        </div>
+
+
+
+        <!-- Project Container -->
+
+        <div
+            class="project-container"
+            id="projectList"
+        >
+
+
+            <!-- Project 1 -->
+
+            <div class="project-card">
+
+                <h2>Library Management System</h2>
+
+                <p>
+                    <strong>Category:</strong>
+                    Management System
+                </p>
+
+                <p>
+                    <strong>Technology:</strong>
+                    Java
+                </p>
+
+                <p>
+                    A simple application for managing books,
+                    students and library records.
+                </p>
+
+                <a
+                    href="#"
+                    class="project-link"
+                    onclick="showProjectMessage(event)"
+                >
+                    View Project
+                </a>
+
+                <button
+                    class="delete-btn"
+                    onclick="deleteProject(this)"
+                >
+                    Delete
+                </button>
+
+            </div>
+
+
+
+            <!-- Project 2 -->
+
+            <div class="project-card">
+
+                <h2>Smart Expiry Rescue</h2>
+
+                <p>
+                    <strong>Category:</strong>
+                    Android Application
+                </p>
+
+                <p>
+                    <strong>Technology:</strong>
+                    Kotlin
+                </p>
+
+                <p>
+                    An application designed to help users
+                    manage products before their expiry date.
+                </p>
+
+                <a
+                    href="#"
+                    class="project-link"
+                    onclick="showProjectMessage(event)"
+                >
+                    View Project
+                </a>
+
+                <button
+                    class="delete-btn"
+                    onclick="deleteProject(this)"
+                >
+                    Delete
+                </button>
+
+            </div>
+
+
+
+            <!-- Project 3 -->
+
+            <div class="project-card">
+
+                <h2>Traffic Simulation System</h2>
+
+                <p>
+                    <strong>Category:</strong>
+                    Simulation
+                </p>
+
+                <p>
+                    <strong>Technology:</strong>
+                    Java
+                </p>
+
+                <p>
+                    A simple project that demonstrates
+                    traffic movement and signal management.
+                </p>
+
+                <a
+                    href="#"
+                    class="project-link"
+                    onclick="showProjectMessage(event)"
+                >
+                    View Project
+                </a>
+
+                <button
+                    class="delete-btn"
+                    onclick="deleteProject(this)"
+                >
+                    Delete
+                </button>
+
+            </div>
+
+
+
+            <!-- Project 4 -->
+
+            <div class="project-card">
+
+                <h2>Dairy Management System</h2>
+
+                <p>
+                    <strong>Category:</strong>
+                    Management System
+                </p>
+
+                <p>
+                    <strong>Technology:</strong>
+                    C Programming
+                </p>
+
+                <p>
+                    A basic system for managing dairy products,
+                    customers and daily records.
+                </p>
+
+                <a
+                    href="#"
+                    class="project-link"
+                    onclick="showProjectMessage(event)"
+                >
+                    View Project
+                </a>
+
+                <button
+                    class="delete-btn"
+                    onclick="deleteProject(this)"
+                >
+                    Delete
+                </button>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- No Result Message -->
+
+        <p
+            id="noResult"
+            class="no-result"
+        >
+            No projects found.
+        </p>
+
+
+    </section>
+
+
+
+    <footer>
+
+        <p>
+            © 2026 Student Project Showcase Portal
+        </p>
+
+    </footer>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
